@@ -9,7 +9,7 @@ async function loadGifs() {
 
   try {
     // GitHubのContents APIを叩いて、フォルダ内のファイル一覧を取得する（トークンなしの公開APIでOK）
-    const response = await fetch(`https://williamsmobile.co.uk/proxy.php?url=https://api.github.com/repos/ahahanoda/ahahanoda.github.io/contents/gifs/`);
+    const response = await fetch(`http://williamsmobile.co.uk/proxy.php?url=https%3A%2F%2Fapi.github.com%2Frepositories%2F1388240598%2Fcontents%2Fgifs&internal=1`);
     const files = await response.json();
 
     // フォルダ内のファイルを1つずつ処理
